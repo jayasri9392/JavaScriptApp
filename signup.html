@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup Form</title>
+    <script src="signupvalidation.js"></script>
+    <style>
+    /* form box */
+    form {
+    width: 400px;
+    margin: 80px auto;     /* center form */
+    padding: 20px;
+    border: 2px solid black;
+}
+    /* heading */
+    h3 {
+    text-align: center;
+}
+    </style>
+</head>
+<body>
+
+<h3>Signup Form</h3>
+
+<form onsubmit="return validate()" action="success.html" method="post">
+
+    <label>Username:</label>
+    <input type="text" id="username"><br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password"><br><br>
+
+    <label>Confirm Password:</label>
+    <input type="password" id="cmpassword"><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female<br><br>
+
+    <label>Mobile No:</label>
+    <input type="text" id="number"><br><br>
+
+    <label>DOB:</label>
+    <input type="date" id="dob"><br><br>
+
+    <label>Address:</label><br>
+    <textarea rows="4" cols="20"></textarea><br><br>
+
+    <label>Qualification:</label>
+    <select>
+        <option>Select</option>
+        <option>B.Tech</option>
+        <option>B.Sc</option>
+        <option>MCA</option>
+    </select><br><br>
+
+    <label>Skills:</label>
+    <select>
+        <option>Java</option>
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JavaScript</option>
+    </select><br><br>
+
+    <label>Preferred Shift:</label>
+    <input type="checkbox"> Day
+    <input type="checkbox"> Night<br><br>
+
+    <label>Email:</label>
+    <input type="text" id="email"><br><br>
+
+    <label>Upload Resume:</label>
+    <input type="file"><br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

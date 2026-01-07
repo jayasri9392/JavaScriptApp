@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="validate.js"></script>
+</head>
+<body>
+    <form onsubmit="return validate()" action="success.html" method="post">
+        <label for="username">username:</label>
+        <input type="text" name="name" id="username"><br></br>    <!--br is the void tag-->        
+        <label for="password">password:</label>                     
+        <input type="password"  name="password" id="password"><br></br>
+        <input type="submit" value="login">
+    </form>
+</body>
+</html>
